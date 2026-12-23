@@ -1,882 +1,1912 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammed Hashim T – Software Engineer</title>
-<meta name="description" content="Software engineer in Dubai building Android and iOS apps with Flutter, backend services, application support and testing. Healthcare conference and event apps live on Google Play and the App Store.">
-<meta name="theme-color" content="#081228">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Mohammed Hashim T – Software Engineer">
-<meta property="og:description" content="Flutter apps, backend services, application support and testing. Healthcare conference and event apps live on Google Play and the App Store.">
-<meta property="og:image" content="images/profile-photo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F4F6FB; --card:#FFFFFF; --ink:#0F1A2E; --muted:#56627A;
-  --blue:#0B5FD6; --sky:#54C5F8; --line:#E0E6F1; --navy:#0C1B36;
-  --display:'Bricolage Grotesque',system-ui,sans-serif;
-  --body:'DM Sans',system-ui,sans-serif;
-  --shadow:0 1px 2px rgba(15,26,46,.04),0 8px 24px -12px rgba(15,26,46,.12);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-img{max-width:100%}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
-h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:12px}
-section{padding:88px 0}
-.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
-.lead{color:var(--muted);max-width:62ch}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Hashim T – Software Engineer</title>
+  <meta name="description"
+    content="Software engineer in Dubai building Android and iOS apps with Flutter, backend services, application support and testing. Healthcare conference and event apps live on Google Play and the App Store.">
+  <meta name="theme-color" content="#081228">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammed Hashim T – Software Engineer">
+  <meta property="og:description"
+    content="Flutter apps, backend services, application support and testing. Healthcare conference and event apps live on Google Play and the App Store.">
+  <meta property="og:image" content="images/profile-photo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F6FB;
+      --card: #FFFFFF;
+      --ink: #0F1A2E;
+      --muted: #56627A;
+      --blue: #0B5FD6;
+      --sky: #54C5F8;
+      --line: #E0E6F1;
+      --navy: #0C1B36;
+      --display: 'Bricolage Grotesque', system-ui, sans-serif;
+      --body: 'DM Sans', system-ui, sans-serif;
+      --shadow: 0 1px 2px rgba(15, 26, 46, .04), 0 8px 24px -12px rgba(15, 26, 46, .12);
+    }
 
-/* nav */
-header{position:sticky;top:0;z-index:30;background:rgba(8,18,40,.78);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
-nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--display);font-weight:800;font-size:21px;text-decoration:none;color:#fff}
-.logo span{color:var(--sky)}
-nav ul{display:flex;align-items:center;gap:26px;list-style:none;font-size:15px}
-nav ul a{text-decoration:none;color:#B4C3DC;font-weight:500}
-nav ul a:hover{color:#fff}
-nav ul a.cta{background:var(--sky);color:var(--navy);padding:8px 18px;border-radius:8px;font-weight:700}
-nav ul a.cta:hover{background:#8FDAFB;color:var(--navy)}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
 
-/* hero */
-@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
-.hero{position:relative;overflow:hidden;padding:84px 0 104px;color:#fff;background:
-  radial-gradient(640px 460px at 76% 42%,rgba(84,197,248,.30),transparent 65%),
-  radial-gradient(560px 380px at 0% 100%,rgba(11,95,214,.40),transparent 60%),
-  linear-gradient(180deg,#081228,#0C1B36)}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:48px 48px;
-  -webkit-mask-image:radial-gradient(ellipse at 72% 42%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 72% 42%,#000 15%,transparent 72%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.status{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500;color:#D6E2F5;margin-bottom:24px}
-.status i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.22)}
-.hero h1{font-size:clamp(40px,6.4vw,70px);font-weight:800;color:#fff}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--sky),#9DB8FF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{margin:22px 0 32px;font-size:19px;color:#B4C3DC;max-width:50ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;border:2px solid #fff;transition:.15s}
-.btn.fill{background:var(--sky);border-color:var(--sky);color:var(--navy)}
-.btn.fill:hover{background:#8FDAFB;border-color:#8FDAFB;transform:translateY(-2px)}
-.btn.line{color:#fff;border-color:rgba(255,255,255,.4)}
-.btn.line:hover{border-color:var(--sky);color:var(--sky)}
-.stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:44px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
-.stats div b{display:block;font-family:var(--display);font-size:34px;font-weight:800;line-height:1;color:#fff}
-.stats div span{font-size:14px;color:#9FB6D9}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px
+    }
 
-/* photo stage */
-.stage{position:relative;width:min(440px,100%);aspect-ratio:1/1.14;margin:0 auto}
-.stage::before{content:"";position:absolute;inset:12% -6% -4%;background:radial-gradient(circle,rgba(84,197,248,.5),transparent 66%);filter:blur(46px)}
-.frame{position:absolute;inset:0 7%;border-radius:999px 999px 36px 36px;padding:4px;
-  background:conic-gradient(from var(--a),var(--sky),var(--blue),#7A3FD1,var(--sky));
-  animation:spin 8s linear infinite;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-.frame img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 18%;border-radius:995px 995px 32px 32px;background:#0C1B36}
-@keyframes spin{to{--a:360deg}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    body {
+      font-family: var(--body);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased
+    }
 
-.chip{position:absolute;z-index:2;padding:7px 16px;border-radius:99px;font-weight:700;font-size:14px;color:#fff;
-  background:rgba(12,27,54,.72);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);animation:float 5s ease-in-out infinite}
-.chip::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sky);margin-right:8px}
-.c1{top:8%;left:0}
-.c2{top:22%;right:-2%;animation-delay:-1.5s}
-.c3{top:46%;right:-6%;animation-delay:-3s}
-.glass{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:16px;
-  background:rgba(255,255,255,.94);color:var(--ink);box-shadow:0 18px 40px -12px rgba(0,0,0,.45);animation:float 6s ease-in-out infinite}
-.glass strong{display:block;font-family:var(--display);font-size:16px;line-height:1.2}
-.glass small{display:block;font-size:12.5px;color:var(--muted)}
-.glass .tick{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#22C55E;color:#fff;font-size:16px;flex:none}
-.g1{left:-6%;top:62%;animation-delay:-2s}
-.g2{right:-2%;bottom:3%;animation-delay:-4s}
+    a {
+      color: inherit
+    }
 
-/* about */
-.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.facts{display:grid;gap:14px;align-content:start}
-.fact{border-left:4px solid var(--sky);padding:6px 0 6px 18px}
-.fact b{display:block;font-family:var(--display);font-size:22px}
-.fact span{color:var(--muted);font-size:15px}
+    img {
+      max-width: 100%
+    }
 
-/* works */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-top:36px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
-.app:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(12,27,54,.25)}
-.app .appicon{height:60px;width:auto;max-width:150px;object-fit:contain;margin-bottom:18px;border-radius:12px;align-self:flex-start}
-.app h3{font-size:24px;font-weight:700}
-.kind{color:var(--blue);font-weight:700;font-size:14px;margin:2px 0 10px}
-.app p{color:var(--muted);font-size:15.5px}
-.shots{display:flex;gap:10px;overflow-x:auto;margin:18px 0 6px;padding-bottom:8px;scroll-snap-type:x mandatory}
-.shots img{height:260px;width:auto;border-radius:14px;border:1px solid var(--line);scroll-snap-align:start;flex:none;background:var(--bg)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px;margin-top:auto;padding-top:12px}
-.tags span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 11px;font-size:13px}
-.stores{display:flex;gap:10px;flex-wrap:wrap}
-.stores a{font-size:14px;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:8px;background:var(--ink);color:#fff;transition:.15s}
-.stores a:hover{background:var(--blue)}
-.more{margin-top:32px;color:var(--muted)}
-.more a{color:var(--blue);font-weight:700}
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px;
+      border-radius: 4px
+    }
 
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:32px}
-.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
-.skill h3{font-size:18px;margin-bottom:12px}
-.skill ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.skill li{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:14px}
-.skill p{color:var(--muted);font-size:15px}
-.skill .num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-family:var(--display);font-weight:800;font-size:15px;margin-bottom:12px}
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
 
-/* experience */
-.tl{margin-top:32px;border-left:3px solid var(--line);padding-left:28px;display:grid;gap:34px}
-.job{position:relative}
-.job::before{content:"";position:absolute;left:-37px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
-.job h3{font-size:22px}
-.job .when{color:var(--muted);font-size:14.5px;margin:2px 0 10px}
-.job ul{padding-left:18px;color:var(--muted);font-size:15.5px;max-width:70ch}
-.job li{margin-bottom:5px}
+    h1,
+    h2,
+    h3 {
+      font-family: var(--display);
+      line-height: 1.1;
+      letter-spacing: -.02em
+    }
 
-/* contact */
-.contact{background:var(--navy);color:#fff}
-.contact h2{color:#fff}
-.contact .lead{color:#B4C3DC}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.links a{padding:12px 22px;border-radius:10px;border:2px solid rgba(255,255,255,.7);text-decoration:none;font-weight:700;font-size:15px;transition:.15s}
-.links a:first-child{background:var(--sky);border-color:var(--sky);color:var(--navy)}
-.links a:hover{border-color:var(--sky);color:var(--sky)}
-.links a:first-child:hover{color:var(--navy);background:#7BD6FB;border-color:#7BD6FB}
-footer{background:var(--navy);color:#7F93B5;text-align:center;font-size:14px;padding:20px 0 30px;border-top:1px solid rgba(255,255,255,.08)}
+    h2 {
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 800;
+      margin-bottom: 12px
+    }
 
-@media(max-width:800px){
-  .hero{padding:44px 0 72px}
-  .hero .wrap,.about .wrap{grid-template-columns:1fr}
-  .stage{order:-1;width:min(300px,86%)}
-  .c3{display:none}
-  .g1{left:-10%}
-  .g2{right:-8%}
-  .glass{padding:9px 12px}
-  .glass strong{font-size:14px}
-  nav ul{gap:14px;font-size:14px}
-  nav ul li:nth-child(n+4){display:none}
-  nav ul li:last-child{display:block}
-  section{padding:56px 0}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.app{transition:none}.frame,.chip,.glass{animation:none}}
+    section {
+      padding: 88px 0
+    }
 
-/* -------------------------------------------------------
+    .eyebrow {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 12px
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 62ch
+    }
+
+    /* nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(8, 18, 40, .78);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, .08)
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px
+    }
+
+    .logo {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 21px;
+      text-decoration: none;
+      color: #fff
+    }
+
+    .logo span {
+      color: var(--sky)
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+      font-size: 15px
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #B4C3DC;
+      font-weight: 500
+    }
+
+    nav ul a:hover {
+      color: #fff
+    }
+
+    nav ul a.cta {
+      background: var(--sky);
+      color: var(--navy);
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 700
+    }
+
+    nav ul a.cta:hover {
+      background: #8FDAFB;
+      color: var(--navy)
+    }
+
+    /* hero */
+    @property --a {
+      syntax: '<angle>';
+      initial-value: 0deg;
+      inherits: false
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 84px 0 104px;
+      color: #fff;
+      background:
+        radial-gradient(640px 460px at 76% 42%, rgba(84, 197, 248, .30), transparent 65%),
+        radial-gradient(560px 380px at 0% 100%, rgba(11, 95, 214, .40), transparent 60%),
+        linear-gradient(180deg, #081228, #0C1B36)
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px);
+      background-size: 48px 48px;
+      -webkit-mask-image: radial-gradient(ellipse at 72% 42%, #000 15%, transparent 72%);
+      mask-image: radial-gradient(ellipse at 72% 42%, #000 15%, transparent 72%)
+    }
+
+    .hero .wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 40px;
+      align-items: center
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 99px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #D6E2F5;
+      margin-bottom: 24px
+    }
+
+    .status i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, .22)
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6.4vw, 70px);
+      font-weight: 800;
+      color: #fff
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--sky), #9DB8FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .hero p {
+      margin: 22px 0 32px;
+      font-size: 19px;
+      color: #B4C3DC;
+      max-width: 50ch
+    }
+
+    .btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 15px;
+      border: 2px solid #fff;
+      transition: .15s
+    }
+
+    .btn.fill {
+      background: var(--sky);
+      border-color: var(--sky);
+      color: var(--navy)
+    }
+
+    .btn.fill:hover {
+      background: #8FDAFB;
+      border-color: #8FDAFB;
+      transform: translateY(-2px)
+    }
+
+    .btn.line {
+      color: #fff;
+      border-color: rgba(255, 255, 255, .4)
+    }
+
+    .btn.line:hover {
+      border-color: var(--sky);
+      color: var(--sky)
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 36px;
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, .14)
+    }
+
+    .stats div b {
+      display: block;
+      font-family: var(--display);
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1;
+      color: #fff
+    }
+
+    .stats div span {
+      font-size: 14px;
+      color: #9FB6D9
+    }
+
+    /* photo stage */
+    .stage {
+      position: relative;
+      width: min(440px, 100%);
+      aspect-ratio: 1/1.14;
+      margin: 0 auto
+    }
+
+    .stage::before {
+      content: "";
+      position: absolute;
+      inset: 12% -6% -4%;
+      background: radial-gradient(circle, rgba(84, 197, 248, .5), transparent 66%);
+      filter: blur(46px)
+    }
+
+    .frame {
+      position: absolute;
+      inset: 0 7%;
+      border-radius: 999px 999px 36px 36px;
+      padding: 4px;
+      background: conic-gradient(from var(--a), var(--sky), var(--blue), #7A3FD1, var(--sky));
+      animation: spin 8s linear infinite;
+      box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .6)
+    }
+
+    .frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      object-position: center 18%;
+      border-radius: 995px 995px 32px 32px;
+      background: #0C1B36
+    }
+
+    @keyframes spin {
+      to {
+        --a: 360deg
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-10px)
+      }
+    }
+
+    .chip {
+      position: absolute;
+      z-index: 2;
+      padding: 7px 16px;
+      border-radius: 99px;
+      font-weight: 700;
+      font-size: 14px;
+      color: #fff;
+      background: rgba(12, 27, 54, .72);
+      border: 1px solid rgba(255, 255, 255, .22);
+      backdrop-filter: blur(10px);
+      animation: float 5s ease-in-out infinite
+    }
+
+    .chip::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--sky);
+      margin-right: 8px
+    }
+
+    .c1 {
+      top: 8%;
+      left: 0
+    }
+
+    .c2 {
+      top: 22%;
+      right: -2%;
+      animation-delay: -1.5s
+    }
+
+    .c3 {
+      top: 46%;
+      right: -6%;
+      animation-delay: -3s
+    }
+
+    .glass {
+      position: absolute;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, .94);
+      color: var(--ink);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .45);
+      animation: float 6s ease-in-out infinite
+    }
+
+    .glass strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 16px;
+      line-height: 1.2
+    }
+
+    .glass small {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted)
+    }
+
+    .glass .tick {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #22C55E;
+      color: #fff;
+      font-size: 16px;
+      flex: none
+    }
+
+    .g1 {
+      left: -6%;
+      top: 62%;
+      animation-delay: -2s
+    }
+
+    .g2 {
+      right: -2%;
+      bottom: 3%;
+      animation-delay: -4s
+    }
+
+    /* about */
+    .about {
+      background: var(--card);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .about .wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px
+    }
+
+    .facts {
+      display: grid;
+      gap: 14px;
+      align-content: start
+    }
+
+    .fact {
+      border-left: 4px solid var(--sky);
+      padding: 6px 0 6px 18px
+    }
+
+    .fact b {
+      display: block;
+      font-family: var(--display);
+      font-size: 22px
+    }
+
+    .fact span {
+      color: var(--muted);
+      font-size: 15px
+    }
+
+    /* works */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+      margin-top: 36px
+    }
+
+    .app {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform .2s, box-shadow .2s
+    }
+
+    .app:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px -18px rgba(12, 27, 54, .25)
+    }
+
+    .app .appicon {
+      height: 60px;
+      width: auto;
+      max-width: 150px;
+      object-fit: contain;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      align-self: flex-start
+    }
+
+    .app h3 {
+      font-size: 24px;
+      font-weight: 700
+    }
+
+    .kind {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 14px;
+      margin: 2px 0 10px
+    }
+
+    .app p {
+      color: var(--muted);
+      font-size: 15.5px
+    }
+
+    .shots {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      margin: 18px 0 6px;
+      padding-bottom: 8px;
+      scroll-snap-type: x mandatory
+    }
+
+    .shots img {
+      height: 260px;
+      width: auto;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      scroll-snap-align: start;
+      flex: none;
+      background: var(--bg)
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 18px;
+      margin-top: auto;
+      padding-top: 12px
+    }
+
+    .tags span {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 2px 11px;
+      font-size: 13px
+    }
+
+    .stores {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .stores a {
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: #fff;
+      transition: .15s
+    }
+
+    .stores a:hover {
+      background: var(--blue)
+    }
+
+    .more {
+      margin-top: 32px;
+      color: var(--muted)
+    }
+
+    .more a {
+      color: var(--blue);
+      font-weight: 700
+    }
+
+    /* skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 32px
+    }
+
+    .skill {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow)
+    }
+
+    .skill h3 {
+      font-size: 18px;
+      margin-bottom: 12px
+    }
+
+    .skill ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px
+    }
+
+    .skill li {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 14px
+    }
+
+    .skill p {
+      color: var(--muted);
+      font-size: 15px
+    }
+
+    .skill .num {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 15px;
+      margin-bottom: 12px
+    }
+
+    /* experience */
+    .tl {
+      margin-top: 32px;
+      border-left: 3px solid var(--line);
+      padding-left: 28px;
+      display: grid;
+      gap: 34px
+    }
+
+    .job {
+      position: relative
+    }
+
+    .job::before {
+      content: "";
+      position: absolute;
+      left: -37px;
+      top: 8px;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--blue);
+      border: 3px solid var(--bg)
+    }
+
+    .job h3 {
+      font-size: 22px
+    }
+
+    .job .when {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 2px 0 10px
+    }
+
+    .job ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 15.5px;
+      max-width: 70ch
+    }
+
+    .job li {
+      margin-bottom: 5px
+    }
+
+    /* contact */
+    .contact {
+      background: var(--navy);
+      color: #fff
+    }
+
+    .contact h2 {
+      color: #fff
+    }
+
+    .contact .lead {
+      color: #B4C3DC
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px
+    }
+
+    .links a {
+      padding: 12px 22px;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, .7);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      transition: .15s
+    }
+
+    .links a:first-child {
+      background: var(--sky);
+      border-color: var(--sky);
+      color: var(--navy)
+    }
+
+    .links a:hover {
+      border-color: var(--sky);
+      color: var(--sky)
+    }
+
+    .links a:first-child:hover {
+      color: var(--navy);
+      background: #7BD6FB;
+      border-color: #7BD6FB
+    }
+
+    footer {
+      background: var(--navy);
+      color: #7F93B5;
+      text-align: center;
+      font-size: 14px;
+      padding: 20px 0 30px;
+      border-top: 1px solid rgba(255, 255, 255, .08)
+    }
+
+    @media(max-width:800px) {
+      .hero {
+        padding: 44px 0 72px
+      }
+
+      .hero .wrap,
+      .about .wrap {
+        grid-template-columns: 1fr
+      }
+
+      .stage {
+        order: -1;
+        width: min(300px, 86%)
+      }
+
+      .c3 {
+        display: none
+      }
+
+      .g1 {
+        left: -10%
+      }
+
+      .g2 {
+        right: -8%
+      }
+
+      .glass {
+        padding: 9px 12px
+      }
+
+      .glass strong {
+        font-size: 14px
+      }
+
+      nav ul {
+        gap: 14px;
+        font-size: 14px
+      }
+
+      nav ul li:nth-child(n+4) {
+        display: none
+      }
+
+      nav ul li:last-child {
+        display: block
+      }
+
+      section {
+        padding: 56px 0
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      .app {
+        transition: none
+      }
+
+      .frame,
+      .chip,
+      .glass {
+        animation: none
+      }
+    }
+
+    /* -------------------------------------------------------
    Premium interaction layer
 -------------------------------------------------------- */
-:root {
-  --ease-out: cubic-bezier(.22, 1, .36, 1);
-  --accent-glow: 0 0 32px rgba(84,197,248,.18);
-}
-body {
-  overflow-x: hidden;
-}
-::selection {
-  color: #081228;
-  background: #8FDAFB;
-}
-.scroll-progress {
-  position: fixed;
-  z-index: 100;
-  inset: 0 auto auto 0;
-  width: 100%;
-  height: 3px;
-  background: transparent;
-  pointer-events: none;
-}
-.scroll-progress span {
-  display: block;
-  width: 0;
-  height: 100%;
-  background: linear-gradient(90deg, #54C5F8, #0B5FD6, #9DB8FF);
-  box-shadow: 0 0 12px rgba(84,197,248,.55);
-  transition: width .08s linear;
-}
-header {
-  transition: background .25s ease, box-shadow .25s ease;
-}
-.logo {
-  transition: color .2s ease, letter-spacing .2s ease;
-}
-.logo:hover {
-  letter-spacing: .4px;
-}
-nav ul a {
-  position: relative;
-  transition: color .2s ease;
-}
-nav ul a:not(.cta)::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 100%;
-  bottom: -7px;
-  height: 2px;
-  border-radius: 2px;
-  background: var(--sky);
-  transition: right .25s var(--ease-out);
-}
-nav ul a:not(.cta):hover::after,
-nav ul a:not(.cta).active::after {
-  right: 0;
-}
-nav ul a.active {
-  color: #fff;
-}
-.hero {
-  isolation: isolate;
-}
-.hero::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 420px;
-  height: 420px;
-  right: -180px;
-  top: -210px;
-  border: 1px solid rgba(84,197,248,.14);
-  border-radius: 50%;
-  box-shadow: 0 0 0 42px rgba(84,197,248,.025), 0 0 0 84px rgba(84,197,248,.02);
-  animation: orbitPulse 9s ease-in-out infinite alternate;
-  pointer-events: none;
-}
-.intro > * {
-  animation: heroEnter .8s var(--ease-out) both;
-}
-.intro .status { animation-delay: .05s; }
-.intro h1 { animation-delay: .14s; }
-.intro > p { animation-delay: .23s; }
-.intro .btns { animation-delay: .32s; }
-.intro .stats { animation-delay: .42s; }
-.stage {
-  animation: stageEnter 1s .18s var(--ease-out) both;
-}
-.frame {
-  transition: box-shadow .4s ease, transform .4s var(--ease-out);
-}
-.stage:hover .frame {
-  box-shadow: 0 45px 95px -25px rgba(0,0,0,.72), var(--accent-glow);
-  transform: translateY(-5px);
-}
-.btn, .stores a, .links a {
-  position: relative;
-  overflow: hidden;
-  transition: transform .25s var(--ease-out), box-shadow .25s ease, background .25s ease, border-color .25s ease, color .25s ease;
-}
-.btn::after, .stores a::after, .links a::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(110deg, transparent 20%, rgba(255,255,255,.18) 48%, transparent 76%);
-  transform: translateX(-120%);
-  transition: transform .65s ease;
-  pointer-events: none;
-}
-.btn:hover::after, .stores a:hover::after, .links a:hover::after {
-  transform: translateX(120%);
-}
-.btn:active, .stores a:active, .links a:active {
-  transform: translateY(0) scale(.98);
-}
-.app {
-  position: relative;
-  overflow: hidden;
-  transform: translateZ(0);
-  transition: transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease;
-}
-.app::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 3px;
-  background: linear-gradient(90deg, var(--blue), var(--sky), #9DB8FF);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform .4s var(--ease-out);
-}
-.app:hover {
-  transform: translateY(-8px);
-  border-color: rgba(11,95,214,.28);
-  box-shadow: 0 24px 55px -25px rgba(12,27,54,.38);
-}
-.app:hover::before {
-  transform: scaleX(1);
-}
-.app .appicon {
-  transition: transform .35s var(--ease-out), box-shadow .35s ease;
-}
-.app:hover .appicon {
-  transform: translateY(-3px) scale(1.04);
-  box-shadow: 0 10px 24px rgba(12,27,54,.12);
-}
-.shots img {
-  transition: transform .35s var(--ease-out), box-shadow .35s ease;
-}
-.shots img:hover {
-  transform: translateY(-5px) scale(1.025);
-  box-shadow: 0 14px 28px rgba(12,27,54,.18);
-}
-.tags span, .skill li {
-  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
-}
-.tags span:hover, .skill li:hover {
-  color: var(--blue);
-  background: #EAF4FF;
-  border-color: rgba(11,95,214,.25);
-  transform: translateY(-2px);
-}
-.skill {
-  transition: transform .3s var(--ease-out), box-shadow .3s ease, border-color .3s ease;
-}
-.skill:hover {
-  transform: translateY(-5px);
-  border-color: rgba(11,95,214,.25);
-  box-shadow: 0 18px 38px -20px rgba(12,27,54,.28);
-}
-.fact {
-  transition: transform .25s var(--ease-out), border-color .25s ease;
-}
-.fact:hover {
-  transform: translateX(5px);
-  border-color: var(--blue);
-}
-.tl {
-  position: relative;
-}
-.tl::before {
-  content: "";
-  position: absolute;
-  left: -3px;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  border-radius: 5px;
-  background: linear-gradient(180deg, var(--sky), var(--blue), rgba(11,95,214,.08));
-}
-.job {
-  transition: transform .3s var(--ease-out);
-}
-.job:hover {
-  transform: translateX(5px);
-}
-.job::before {
-  transition: box-shadow .25s ease, transform .25s ease;
-}
-.job:hover::before {
-  transform: scale(1.18);
-  box-shadow: 0 0 0 6px rgba(11,95,214,.10);
-}
-.contact {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(520px 300px at 90% 15%, rgba(84,197,248,.15), transparent 70%),
-    radial-gradient(460px 300px at 0% 100%, rgba(11,95,214,.22), transparent 70%),
-    var(--navy);
-}
-.contact .links a {
-  backdrop-filter: blur(8px);
-}
-.back-to-top {
-  position: fixed;
-  z-index: 40;
-  right: 24px;
-  bottom: 24px;
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  border: 1px solid rgba(255,255,255,.18);
-  border-radius: 14px;
-  color: #081228;
-  background: var(--sky);
-  box-shadow: 0 12px 30px rgba(8,18,40,.2);
-  font-size: 23px;
-  font-weight: 700;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(12px);
-  transition: opacity .25s ease, visibility .25s ease, transform .25s var(--ease-out), background .2s ease;
-}
-.back-to-top.visible {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-.back-to-top:hover {
-  background: #8FDAFB;
-  transform: translateY(-4px);
-}
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity .7s var(--ease-out) var(--reveal-delay, 0ms), transform .7s var(--ease-out) var(--reveal-delay, 0ms);
-}
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.menu-toggle {
-  display: none;
-}
-@keyframes heroEnter {
-  from { opacity: 0; transform: translateY(22px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes stageEnter {
-  from { opacity: 0; transform: translateY(24px) scale(.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes orbitPulse {
-  from { transform: scale(.94); opacity: .55; }
-  to { transform: scale(1.06); opacity: 1; }
-}
-@media (max-width: 800px) {
-  header .wrap { position: relative; }
-  nav { height: 64px; }
-  .menu-toggle {
-    display: flex;
-    width: 42px;
-    height: 42px;
-    padding: 10px;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-    border: 1px solid rgba(255,255,255,.16);
-    border-radius: 10px;
-    background: rgba(255,255,255,.07);
-    cursor: pointer;
-  }
-  .menu-toggle span {
-    display: block;
-    width: 20px;
-    height: 2px;
-    border-radius: 2px;
-    background: #fff;
-    transition: transform .25s ease, opacity .2s ease;
-  }
-  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
-  .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
-  nav ul.nav-links {
-    position: absolute;
-    top: calc(100% + 9px);
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 4px;
-    padding: 12px;
-    border: 1px solid rgba(255,255,255,.12);
-    border-radius: 14px;
-    background: rgba(8,18,40,.97);
-    box-shadow: 0 18px 40px rgba(0,0,0,.28);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-8px);
-    transition: opacity .2s ease, visibility .2s ease, transform .2s ease;
-  }
-  nav ul.nav-links.open {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  nav ul.nav-links li,
-  nav ul.nav-links li:nth-child(n+4) {
-    display: block;
-  }
-  nav ul.nav-links a {
-    display: block;
-    padding: 10px 12px;
-    border-radius: 8px;
-  }
-  nav ul.nav-links a:hover,
-  nav ul.nav-links a.active {
-    background: rgba(255,255,255,.08);
-  }
-  nav ul.nav-links a.cta {
-    text-align: center;
-    margin-top: 4px;
-  }
-  .back-to-top { right: 16px; bottom: 16px; }
-}
-@media (max-width: 520px) {
-  body { font-size: 16px; }
-  .wrap { padding-left: 20px; padding-right: 20px; }
-  .hero h1 { font-size: clamp(38px, 11vw, 54px); }
-  .hero p { font-size: 17px; }
-  .stats { gap: 22px; }
-  .stats div b { font-size: 29px; }
-  .grid { grid-template-columns: minmax(0, 1fr); }
-  .app { padding: 20px; }
-  .shots img { height: 230px; }
-  .links a { width: 100%; text-align: center; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-}
+    :root {
+      --ease-out: cubic-bezier(.22, 1, .36, 1);
+      --accent-glow: 0 0 32px rgba(84, 197, 248, .18);
+    }
 
-</style>
+    body {
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      color: #081228;
+      background: #8FDAFB;
+    }
+
+    .scroll-progress {
+      position: fixed;
+      z-index: 100;
+      inset: 0 auto auto 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+      pointer-events: none;
+    }
+
+    .scroll-progress span {
+      display: block;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, #54C5F8, #0B5FD6, #9DB8FF);
+      box-shadow: 0 0 12px rgba(84, 197, 248, .55);
+      transition: width .08s linear;
+    }
+
+    header {
+      transition: background .25s ease, box-shadow .25s ease;
+    }
+
+    .logo {
+      transition: color .2s ease, letter-spacing .2s ease;
+    }
+
+    .logo:hover {
+      letter-spacing: .4px;
+    }
+
+    nav ul a {
+      position: relative;
+      transition: color .2s ease;
+    }
+
+    nav ul a:not(.cta)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 100%;
+      bottom: -7px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--sky);
+      transition: right .25s var(--ease-out);
+    }
+
+    nav ul a:not(.cta):hover::after,
+    nav ul a:not(.cta).active::after {
+      right: 0;
+    }
+
+    nav ul a.active {
+      color: #fff;
+    }
+
+    .hero {
+      isolation: isolate;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 420px;
+      height: 420px;
+      right: -180px;
+      top: -210px;
+      border: 1px solid rgba(84, 197, 248, .14);
+      border-radius: 50%;
+      box-shadow: 0 0 0 42px rgba(84, 197, 248, .025), 0 0 0 84px rgba(84, 197, 248, .02);
+      animation: orbitPulse 9s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .intro>* {
+      animation: heroEnter .8s var(--ease-out) both;
+    }
+
+    .intro .status {
+      animation-delay: .05s;
+    }
+
+    .intro h1 {
+      animation-delay: .14s;
+    }
+
+    .intro>p {
+      animation-delay: .23s;
+    }
+
+    .intro .btns {
+      animation-delay: .32s;
+    }
+
+    .intro .stats {
+      animation-delay: .42s;
+    }
+
+    .stage {
+      animation: stageEnter 1s .18s var(--ease-out) both;
+    }
+
+    .frame {
+      transition: box-shadow .4s ease, transform .4s var(--ease-out);
+    }
+
+    .stage:hover .frame {
+      box-shadow: 0 45px 95px -25px rgba(0, 0, 0, .72), var(--accent-glow);
+      transform: translateY(-5px);
+    }
+
+    .btn,
+    .stores a,
+    .links a {
+      position: relative;
+      overflow: hidden;
+      transition: transform .25s var(--ease-out), box-shadow .25s ease, background .25s ease, border-color .25s ease, color .25s ease;
+    }
+
+    .btn::after,
+    .stores a::after,
+    .links a::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, .18) 48%, transparent 76%);
+      transform: translateX(-120%);
+      transition: transform .65s ease;
+      pointer-events: none;
+    }
+
+    .btn:hover::after,
+    .stores a:hover::after,
+    .links a:hover::after {
+      transform: translateX(120%);
+    }
+
+    .btn:active,
+    .stores a:active,
+    .links a:active {
+      transform: translateY(0) scale(.98);
+    }
+
+    .app {
+      position: relative;
+      overflow: hidden;
+      transform: translateZ(0);
+      transition: transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .app::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--sky), #9DB8FF);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s var(--ease-out);
+    }
+
+    .app:hover {
+      transform: translateY(-8px);
+      border-color: rgba(11, 95, 214, .28);
+      box-shadow: 0 24px 55px -25px rgba(12, 27, 54, .38);
+    }
+
+    .app:hover::before {
+      transform: scaleX(1);
+    }
+
+    .app .appicon {
+      transition: transform .35s var(--ease-out), box-shadow .35s ease;
+    }
+
+    .app:hover .appicon {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 10px 24px rgba(12, 27, 54, .12);
+    }
+
+    .shots img {
+      transition: transform .35s var(--ease-out), box-shadow .35s ease;
+    }
+
+    .shots img:hover {
+      transform: translateY(-5px) scale(1.025);
+      box-shadow: 0 14px 28px rgba(12, 27, 54, .18);
+    }
+
+    .tags span,
+    .skill li {
+      transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .tags span:hover,
+    .skill li:hover {
+      color: var(--blue);
+      background: #EAF4FF;
+      border-color: rgba(11, 95, 214, .25);
+      transform: translateY(-2px);
+    }
+
+    .skill {
+      transition: transform .3s var(--ease-out), box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .skill:hover {
+      transform: translateY(-5px);
+      border-color: rgba(11, 95, 214, .25);
+      box-shadow: 0 18px 38px -20px rgba(12, 27, 54, .28);
+    }
+
+    .fact {
+      transition: transform .25s var(--ease-out), border-color .25s ease;
+    }
+
+    .fact:hover {
+      transform: translateX(5px);
+      border-color: var(--blue);
+    }
+
+    .tl {
+      position: relative;
+    }
+
+    .tl::before {
+      content: "";
+      position: absolute;
+      left: -3px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      border-radius: 5px;
+      background: linear-gradient(180deg, var(--sky), var(--blue), rgba(11, 95, 214, .08));
+    }
+
+    .job {
+      transition: transform .3s var(--ease-out);
+    }
+
+    .job:hover {
+      transform: translateX(5px);
+    }
+
+    .job::before {
+      transition: box-shadow .25s ease, transform .25s ease;
+    }
+
+    .job:hover::before {
+      transform: scale(1.18);
+      box-shadow: 0 0 0 6px rgba(11, 95, 214, .10);
+    }
+
+    .contact {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(520px 300px at 90% 15%, rgba(84, 197, 248, .15), transparent 70%),
+        radial-gradient(460px 300px at 0% 100%, rgba(11, 95, 214, .22), transparent 70%),
+        var(--navy);
+    }
+
+    .contact .links a {
+      backdrop-filter: blur(8px);
+    }
+
+    .back-to-top {
+      position: fixed;
+      z-index: 40;
+      right: 24px;
+      bottom: 24px;
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 14px;
+      color: #081228;
+      background: var(--sky);
+      box-shadow: 0 12px 30px rgba(8, 18, 40, .2);
+      font-size: 23px;
+      font-weight: 700;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity .25s ease, visibility .25s ease, transform .25s var(--ease-out), background .2s ease;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      background: #8FDAFB;
+      transform: translateY(-4px);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s var(--ease-out) var(--reveal-delay, 0ms), transform .7s var(--ease-out) var(--reveal-delay, 0ms);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    @keyframes heroEnter {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes stageEnter {
+      from {
+        opacity: 0;
+        transform: translateY(24px) scale(.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes orbitPulse {
+      from {
+        transform: scale(.94);
+        opacity: .55;
+      }
+
+      to {
+        transform: scale(1.06);
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 800px) {
+      header .wrap {
+        position: relative;
+      }
+
+      nav {
+        height: 64px;
+      }
+
+      .menu-toggle {
+        display: flex;
+        width: 42px;
+        height: 42px;
+        padding: 10px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        border: 1px solid rgba(255, 255, 255, .16);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, .07);
+        cursor: pointer;
+      }
+
+      .menu-toggle span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        border-radius: 2px;
+        background: #fff;
+        transition: transform .25s ease, opacity .2s ease;
+      }
+
+      .menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+
+      nav ul.nav-links {
+        position: absolute;
+        top: calc(100% + 9px);
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, .12);
+        border-radius: 14px;
+        background: rgba(8, 18, 40, .97);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, .28);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity .2s ease, visibility .2s ease, transform .2s ease;
+      }
+
+      nav ul.nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      nav ul.nav-links li,
+      nav ul.nav-links li:nth-child(n+4) {
+        display: block;
+      }
+
+      nav ul.nav-links a {
+        display: block;
+        padding: 10px 12px;
+        border-radius: 8px;
+      }
+
+      nav ul.nav-links a:hover,
+      nav ul.nav-links a.active {
+        background: rgba(255, 255, 255, .08);
+      }
+
+      nav ul.nav-links a.cta {
+        text-align: center;
+        margin-top: 4px;
+      }
+
+      .back-to-top {
+        right: 16px;
+        bottom: 16px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      body {
+        font-size: 16px;
+      }
+
+      .wrap {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      .hero h1 {
+        font-size: clamp(38px, 11vw, 54px);
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .stats {
+        gap: 22px;
+      }
+
+      .stats div b {
+        font-size: 29px;
+      }
+
+      .grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .app {
+        padding: 20px;
+      }
+
+      .shots img {
+        height: 230px;
+      }
+
+      .links a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-<header>
-  <div class="wrap">
-    <nav>
-      <a class="logo" href="#top">Hashim<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span></button>
-      <ul id="primaryNav" class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#works">Apps</a></li>
-        <li><a href="#how">Services</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a class="cta" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-<section class="hero">
-  <div class="wrap">
-    <div class="intro">
-      <span class="status"><i></i>Available immediately · Dubai, UAE</span>
-      <h1>Mohammed Hashim T,<br><em>Software engineer.</em></h1>
-      <p>I build Android and iOS apps with Flutter, backend services, and I support and test live applications. I work directly with clients, and my healthcare conference and event apps are live on Google Play and the App Store.</p>
-      <div class="btns">
-        <a class="btn fill" href="#works">See my apps</a>
-        <a class="btn line" href="Mohammed_Hashim_T_CV.pdf" download>Download CV</a>
-      </div>
-      <div class="stats">
-        <div><b>5+</b><span>Apps built</span></div>
-        <div><b>~3</b><span>Years of experience</span></div>
-        <div><b>2</b><span>Stores: Play and App Store</span></div>
-      </div>
-    </div>
-    <div class="stage">
-      <div class="frame"><img src="images/profile-photo.png" alt="Portrait of Mohammed Hashim T" fetchpriority="high"></div>
-      <span class="chip c1">Flutter</span>
-      <span class="chip c2">Dart</span>
-      <span class="chip c3">Firebase</span>
-      <div class="glass g1"><b class="tick">&#10003;</b><div><strong>Checked in</strong><small>Entry verified</small></div></div>
-      <div class="glass g2"><div><strong>5+ apps shipped</strong><small>Google Play &amp; App Store</small></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="about" id="about">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">About</span>
-      <h2>Software built around what you need</h2>
-      <p class="lead">I’m a software engineer in Dubai with nearly 3 years of professional experience building, deploying and maintaining production software. I build cross-platform Android and iOS apps with Flutter, and backend services with JavaScript, TypeScript, Node.js, NestJS and Express.js. I specialize in healthcare conference and event apps: QR code scanning, attendee management, event registration, digital certificates and payment receipts.</p>
-<p class="lead" style="margin-top:14px">I take requirements directly from clients and customers, turn them into working features, and own them through to release. I also support and test live applications: debugging and log analysis, SQL checks on the database, REST API testing with Postman, issue tracking in Jira, and load testing with k6. I structure apps with Clean Architecture, manage state with Provider, GetX and Riverpod, and work with REST APIs, Firebase and SQLite. I hold an MSc in Computer Science and I’m available immediately.</p>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>5+ apps built</b><span>Five major ones featured below, live in the stores</span></div>
-      <div class="fact"><b>Direct with clients</b><span>Requirements taken straight from the client, no middleman</span></div>
-      <div class="fact"><b>Always building</b><span>Backend, cloud and DevOps learning beyond my day job</span></div>
-      <div class="fact"><b>Dubai, UAE</b><span>Open to relocation</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="works">
-  <div class="wrap">
-    <span class="eyebrow">Work</span>
-    <h2>Featured apps</h2>
-    <p class="lead">These are the five major apps from my work, each live in the store. Tap a store button to try it.</p>
-    <div class="grid">
-
-      <article class="app">
-        <img class="appicon" src="images/cihc/image (4).jpg" alt="CIHC 2026 app icon">
-        <h3>CIHC 2026</h3>
-        <div class="kind">Healthcare conference attendee app</div>
-        <p>Attendees get the schedule, speaker details and event information, with push notifications for announcements.</p>
-        <div class="shots">
-          <img loading="lazy" src="images/cihc/CI 1.png" alt="CIHC screenshot 1">
-          <img loading="lazy" src="images/cihc/CI 2.png" alt="CIHC screenshot 2">
-          <img loading="lazy" src="images/cihc/CI 3.png" alt="CIHC screenshot 3">
-          <img loading="lazy" src="images/cihc/CI 4.png" alt="CIHC screenshot 4">
-        </div>
-        <div class="tags"><span>Flutter</span><span>GetX</span><span>Riverpod</span><span>Firebase</span></div>
-        <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.conferenceprime.cihc" target="_blank" rel="noopener">Google Play</a>
-          <a href="https://apps.apple.com/us/app/cihc-2026/id6811046102" target="_blank" rel="noopener">App Store</a>
-        </div>
-      </article>
-
-      <article class="app">
-        <img class="appicon" src="images/opaic/App icon 2 (1).png" alt="OPAIC 2026 app icon">
-        <h3>OPAIC 2026</h3>
-        <div class="kind">Healthcare conference attendee app</div>
-        <p>View conference sessions and event updates, with API-driven content that stays current during the event.</p>
-        <div class="shots">
-          <img loading="lazy" src="images/opaic/ss 1.png" alt="OPAIC screenshot 1">
-          <img loading="lazy" src="images/opaic/ss 2.png" alt="OPAIC screenshot 2">
-          <img loading="lazy" src="images/opaic/ss 3.png" alt="OPAIC screenshot 3">
-          <img loading="lazy" src="images/opaic/ss 4.png" alt="OPAIC screenshot 4">
-        </div>
-        <div class="tags"><span>Flutter</span><span>GetX</span><span>Riverpod</span><span>Firebase</span></div>
-        <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.conferenceprime.opai26" target="_blank" rel="noopener">Google Play</a>
-          <a href="https://apps.apple.com/us/app/opaic-2026/id6761682450" target="_blank" rel="noopener">App Store</a>
-        </div>
-      </article>
-
-      <article class="app">
-        <img class="appicon" src="images/prime_exhibitor/1024x500 prime exhibitor.jpg" alt="Prime Exhibitor app icon">
-        <h3>Prime Exhibitor</h3>
-        <div class="kind">Visitor management app</div>
-        <p>Helps exhibitors manage visitor interactions at conferences and expos. QR code scanning captures visitor details in seconds.</p>
-        <div class="shots">
-          <img loading="lazy" src="images/prime_exhibitor/shared image (74).jpg" alt="Prime Exhibitor screenshot 1">
-          <img loading="lazy" src="images/prime_exhibitor/shared image (79).jpg" alt="Prime Exhibitor screenshot 2">
-          <img loading="lazy" src="images/prime_exhibitor/shared image (80).jpg" alt="Prime Exhibitor screenshot 3">
-        </div>
-        <div class="tags"><span>Flutter</span><span>QR scanning</span><span>Firebase</span></div>
-        <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.primeexhibitor.conferenceprime" target="_blank" rel="noopener">Google Play</a>
-          <a href="https://apps.apple.com/us/app/conferenceprime-exhibitor/id6739199295" target="_blank" rel="noopener">App Store</a>
-        </div>
-      </article>
-
-      <article class="app">
-        <img class="appicon" src="images/rently/rently 1024 by 512 - Copy.png" alt="Rently app icon">
-        <h3>Rently</h3>
-        <div class="kind">Rental management app</div>
-        <p>Rent and manage equipment, conference tools and devices. Firebase and REST APIs handle listings, bookings and users.</p>
-        <div class="shots">
-          <img loading="lazy" src="images/rently/shared image (59).jpg" alt="Rently screenshot 1">
-          <img loading="lazy" src="images/rently/shared image (63).jpg" alt="Rently screenshot 2">
-          <img loading="lazy" src="images/rently/shared image (64).jpg" alt="Rently screenshot 3">
-        </div>
-        <div class="tags"><span>Flutter</span><span>REST API</span><span>Firebase</span></div>
-        <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.mojgenie.rental_app" target="_blank" rel="noopener">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app">
-        <img class="appicon" src="images/prime_scanner/1920x1080(16_9) (1).png" alt="Prime Scanner app icon">
-        <h3>Prime Scanner</h3>
-        <div class="kind">Check-in and badge scanning app</div>
-        <p>Fast, reliable attendee check-in and badge scanning, optimized for PDA devices at event entry points.</p>
-        <div class="shots">
-          <img loading="lazy" src="images/prime_scanner/ss 1 2.png" alt="Prime Scanner screenshot 1">
-          <img loading="lazy" src="images/prime_scanner/ss 2 2.png" alt="Prime Scanner screenshot 2">
-          <img loading="lazy" src="images/prime_scanner/ss 4 2.png" alt="Prime Scanner screenshot 3">
-          <img loading="lazy" src="images/prime_scanner/SS 5 1.png" alt="Prime Scanner screenshot 4">
-        </div>
-        <div class="tags"><span>Flutter</span><span>PDA devices</span><span>SQLite</span></div>
-        <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.mojgenie.conferenceprimescanningapp" target="_blank" rel="noopener">Google Play</a>
-        </div>
-      </article>
-
-    </div>
-    <p class="more">I’ve built more apps beyond these five. Other projects and practice apps are on <a href="https://github.com/MohammedHashimT/" target="_blank" rel="noopener">my GitHub</a>.</p>
-  </div>
-</section>
-
-<section id="how" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Services</span>
-    <h2>How I work with clients</h2>
-    <p class="lead">I deal with clients and customers directly, so what you ask for is what gets built, released and supported.</p>
-    <div class="skills">
-      <div class="skill"><span class="num">1</span><h3>Requirements</h3><p>I talk to you directly, clarify scope and expectations, and turn business needs into clear features.</p></div>
-      <div class="skill"><span class="num">2</span><h3>Build</h3><p>Android and iOS apps from one Flutter codebase, with backends in JavaScript, TypeScript, Node.js, NestJS and Express.js, REST APIs and Firebase.</p></div>
-      <div class="skill"><span class="num">3</span><h3>Release</h3><p>I handle app signing, release builds and store submissions, then ship updates on Google Play and the App Store.</p></div>
-      <div class="skill"><span class="num">4</span><h3>Application support</h3><p>Debugging and log analysis, root-cause analysis, SQL checks on data, API checks with Postman and Jira ticket tracking, backed by basic Linux and network knowledge.</p></div>
-<div class="skill"><span class="num">5</span><h3>Testing and quality</h3><p>Test automation, API testing, load and stress testing with k6, automated device testing, and clear bug reports that developers can reproduce.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Toolbox</span>
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="skill"><h3>Client and business</h3><ul><li>Requirements gathering</li><li>Client communication</li><li>Business needs to technical solutions</li><li>Stakeholder coordination</li></ul></div>
-      <div class="skill"><h3>Application support</h3><ul><li>Debugging and log analysis</li><li>Root-cause analysis</li><li>Troubleshooting</li><li>Jira (ticketing)</li><li>Bug reporting</li><li>User support</li><li>Basic Linux and servers</li><li>TCP/IP</li><li>Network security</li></ul></div>
-<div class="skill"><h3>QA and testing</h3><ul><li>Test automation</li><li>API testing (Postman)</li><li>Load testing (k6)</li><li>Automated device testing</li><li>Bug reproduction</li><li>CI/CD</li><li>Python</li></ul></div>
-<div class="skill"><h3>Databases and SQL</h3><ul><li>SQL</li><li>MySQL</li><li>SQLite</li><li>Firestore</li><li>Database management</li></ul></div>
-      <div class="skill"><h3>Core</h3><ul><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>Kotlin</li><li>Jetpack Compose</li><li>Reusable UI components</li></ul></div>
-      <div class="skill"><h3>State management</h3><ul><li>Provider</li><li>GetX</li><li>Riverpod</li></ul></div>
-      <div class="skill"><h3>Architecture and practice</h3><ul><li>Clean Architecture</li><li>Code reviews</li><li>Testing and debugging</li><li>CI/CD</li><li>Application security</li><li>Performance optimization</li><li>Agile</li></ul></div>
-      <div class="skill"><h3>Backend</h3><ul><li>JavaScript</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>Express.js</li><li>PHP</li><li>Laravel</li><li>Firebase Auth</li><li>Cloud Messaging</li><li>REST APIs</li><li>Third-party SDKs</li><li>Shared Preferences</li></ul></div>
-      <div class="skill"><h3>Device features</h3><ul><li>QR and barcode scanning</li><li>Camera</li><li>Maps and geolocation</li><li>Biometrics</li><li>Push notifications</li><li>Local notifications</li><li>PDA devices</li></ul></div>
-      <div class="skill"><h3>Release</h3><ul><li>Google Play Console</li><li>App Store Connect</li><li>APK and AAB builds</li></ul></div>
-      <div class="skill"><h3>Tools and web</h3><ul><li>Git and GitHub</li><li>Android Studio</li><li>VS Code</li><li>Postman</li><li>Jira</li><li>k6</li><li>HTML and CSS</li><li>Tailwind CSS</li><li>Python</li></ul></div>
-      <div class="skill"><h3>Certifications</h3><ul><li>AWS</li><li>DevOps Engineering</li><li>Network Security</li><li>TCP/IP</li><li>Data Science</li><li>Big Data</li><li>Python</li><li>Machine Learning</li><li>Flutter Full Stack</li><li>IBM Skills Build</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Career</span>
-    <h2>Experience and education</h2>
-    <div class="tl">
-      <div class="job">
-        <h3>Flutter Developer, Mojgenie IT Solutions</h3>
-        <div class="when">Mar 2025 – Oct 2026 · Kerala, India</div>
-        <ul>
-          <li>Gathered requirements directly from clients and customers, clarified scope and expectations, and turned them into app features delivered end to end.</li>
-          <li>Developed, deployed and maintained 5+ cross-platform apps for Android and iOS, including apps for healthcare conferences.</li>
-          <li>Built conference, exhibitor and rental apps with QR scanning, check-in and attendee management.</li>
-          <li>Implemented event registration, digital certificates and payment receipts.</li>
-          <li>Integrated REST APIs, Firebase and third-party services, with Firebase Authentication for secure user access.</li>
-          <li>Built a check-in app optimized for PDA devices for fast verification at live events.</li>
-          <li>Managed app signing, release builds and store submissions, and maintained updates on Google Play and the App Store.</li>
-<li>Debugged issues using logs and error reports, found root causes and fixed them, and tracked issues in Jira.</li>
-<li>Tested REST API endpoints with Postman, checked data with SQL, and reproduced and reported bugs for developers.</li>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="logo" href="#top">Hashim<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="primaryNav"><span></span><span></span><span></span></button>
+        <ul id="primaryNav" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#works">Apps</a></li>
+          <li><a href="#how">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a class="cta" href="#contact">Contact</a></li>
         </ul>
-      </div>
-      <div class="job">
-        <h3>Flutter Developer, Softroniics</h3>
-        <div class="when">Feb 2024 – Mar 2025 · Kerala, India</div>
-        <ul>
-          <li>Turned UI/UX designs into responsive, reusable, maintainable Flutter widgets and screens.</li>
-          <li>Integrated REST APIs and third-party packages for data-driven features.</li>
-          <li>Used Git for branching and teamwork, took part in code reviews, and tested on emulators and real devices.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <h3>MSc Computer Science</h3>
-        <div class="when">2022 – 2024 · Nilgiri College of Arts and Science</div>
-        <ul><li>BSc Computer Science (2019 – 2022), Government Arts and Science College.</li></ul>
-      </div>
+      </nav>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let’s work together</h2>
-    <p class="lead">I’m available immediately in Dubai and open to relocating. Send me a message about your project or role.</p>
-    <div class="links">
-      <a href="mailto:hashimbabnu272@gmail.com">hashimbabnu272@gmail.com</a>
-      <a href="tel:+971508257804">+971 50 825 7804</a>
-      <a href="https://www.linkedin.com/in/mohammed-hashim-t-824955300/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/MohammedHashimT/" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-</section>
-</main>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="intro">
+          <span class="status"><i></i>Available immediately · Dubai, UAE</span>
+          <h1>Mohammed Hashim T,<br><em>Software engineer.</em></h1>
+          <p>I build Android and iOS apps with Flutter, backend services, and I support and test live applications. I
+            work directly with clients, and my healthcare conference and event apps are live on Google Play and the App
+            Store.</p>
+          <div class="btns">
+            <a class="btn fill" href="#works">See my apps</a>
+            <a class="btn line" href="Mohammed_Hashim_T_CV.pdf" download>Download CV</a>
+          </div>
+          <div class="stats">
+            <div><b>5+</b><span>Apps built</span></div>
+            <div><b>~3</b><span>Years of experience</span></div>
+            <div><b>2</b><span>Stores: Play and App Store</span></div>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="frame"><img src="images/profile-photo.png" alt="Portrait of Mohammed Hashim T"
+              fetchpriority="high"></div>
+          <span class="chip c1">Flutter</span>
+          <span class="chip c2">Dart</span>
+          <span class="chip c3">Firebase</span>
+          <div class="glass g1"><b class="tick">&#10003;</b>
+            <div><strong>Checked in</strong><small>Entry verified</small></div>
+          </div>
+          <div class="glass g2">
+            <div><strong>5+ apps shipped</strong><small>Google Play &amp; App Store</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>© 2026 Mohammed Hashim T</footer>
+    <section class="about" id="about">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2>Software built around what you need</h2>
+          <p class="lead">I’m a software engineer in Dubai with nearly 3 years of professional experience building,
+            deploying and maintaining production software. I build cross-platform Android and iOS apps with Flutter, and
+            backend services with JavaScript, TypeScript, Node.js, NestJS and Express.js. I specialize in healthcare
+            conference and event apps: QR code scanning, attendee management, event registration, digital certificates
+            and payment receipts.</p>
+          <p class="lead" style="margin-top:14px">I take requirements directly from clients and customers, turn them
+            into working features, and own them through to release. I also support and test live applications: debugging
+            and log analysis, SQL checks on the database, REST API testing with Postman, issue tracking in Jira, and
+            load testing with k6. I structure apps with Clean Architecture, manage state with Provider, GetX and
+            Riverpod, and work with REST APIs, Firebase and SQLite. I hold an MSc in Computer Science and I’m available
+            immediately.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>5+ apps built</b><span>Five major ones featured below, live in the stores</span></div>
+          <div class="fact"><b>Direct with clients</b><span>Requirements taken straight from the client, no
+              middleman</span></div>
+          <div class="fact"><b>Always building</b><span>Backend, cloud and DevOps learning beyond my day job</span>
+          </div>
+          <div class="fact"><b>Dubai, UAE</b><span>Open to relocation</span></div>
+        </div>
+      </div>
+    </section>
 
-<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
-<script>
-(() => {
-  const progress = document.getElementById('scrollProgress');
-  const backToTop = document.getElementById('backToTop');
-  const menuToggle = document.querySelector('.menu-toggle');
-  const navLinks = document.querySelector('.nav-links');
-  const navItems = [...document.querySelectorAll('.nav-links a[href^="#"]')];
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    <section id="works">
+      <div class="wrap">
+        <span class="eyebrow">Work</span>
+        <h2>Featured apps</h2>
+        <p class="lead">These are the five major apps from my work, each live in the store. Tap a store button to try
+          it.</p>
+        <div class="grid">
 
-  const updateScrollUI = () => {
-    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-    progress.style.width = `${percent}%`;
-    backToTop.classList.toggle('visible', window.scrollY > 500);
-  };
-  window.addEventListener('scroll', updateScrollUI, { passive: true });
-  updateScrollUI();
+          <article class="app">
+            <img class="appicon" src="images/cihc/image (4).jpg" alt="CIHC 2026 app icon">
+            <h3>CIHC 2026</h3>
+            <div class="kind">Healthcare conference attendee app</div>
+            <p>Attendees get the schedule, speaker details and event information, with push notifications for
+              announcements.</p>
+            <div class="shots">
+              <img loading="lazy" src="images/cihc/CI 1.png" alt="CIHC screenshot 1">
+              <img loading="lazy" src="images/cihc/CI 2.png" alt="CIHC screenshot 2">
+              <img loading="lazy" src="images/cihc/CI 3.png" alt="CIHC screenshot 3">
+              <img loading="lazy" src="images/cihc/CI 4.png" alt="CIHC screenshot 4">
+            </div>
+            <div class="tags"><span>Flutter</span><span>GetX</span><span>Riverpod</span><span>Firebase</span></div>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.conferenceprime.cihc" target="_blank"
+                rel="noopener">Google Play</a>
+              <a href="https://apps.apple.com/us/app/cihc-2026/id6811046102" target="_blank" rel="noopener">App
+                Store</a>
+            </div>
+          </article>
 
-  backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
-  });
+          <article class="app">
+            <img class="appicon" src="images/opaic/App icon 2 (1).png" alt="OPAIC 2026 app icon">
+            <h3>OPAIC 2026</h3>
+            <div class="kind">Healthcare conference attendee app</div>
+            <p>View conference sessions and event updates, with API-driven content that stays current during the event.
+            </p>
+            <div class="shots">
+              <img loading="lazy" src="images/opaic/ss 1.png" alt="OPAIC screenshot 1">
+              <img loading="lazy" src="images/opaic/ss 2.png" alt="OPAIC screenshot 2">
+              <img loading="lazy" src="images/opaic/ss 3.png" alt="OPAIC screenshot 3">
+              <img loading="lazy" src="images/opaic/ss 4.png" alt="OPAIC screenshot 4">
+            </div>
+            <div class="tags"><span>Flutter</span><span>GetX</span><span>Riverpod</span><span>Firebase</span></div>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.conferenceprime.opai26" target="_blank"
+                rel="noopener">Google Play</a>
+              <a href="https://apps.apple.com/us/app/opaic-2026/id6761682450" target="_blank" rel="noopener">App
+                Store</a>
+            </div>
+          </article>
 
-  if (menuToggle && navLinks) {
-    menuToggle.addEventListener('click', () => {
-      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-      menuToggle.setAttribute('aria-expanded', String(!isOpen));
-      menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
-      navLinks.classList.toggle('open', !isOpen);
-      document.body.classList.toggle('menu-open', !isOpen);
-    });
+          <article class="app">
+            <img class="appicon" src="images/prime_exhibitor/1024x500 prime exhibitor.jpg"
+              alt="Prime Exhibitor app icon">
+            <h3>Prime Exhibitor</h3>
+            <div class="kind">Visitor management app</div>
+            <p>Helps exhibitors manage visitor interactions at conferences and expos. QR code scanning captures visitor
+              details in seconds.</p>
+            <div class="shots">
+              <img loading="lazy" src="images/prime_exhibitor/shared image (74).jpg" alt="Prime Exhibitor screenshot 1">
+              <img loading="lazy" src="images/prime_exhibitor/shared image (79).jpg" alt="Prime Exhibitor screenshot 2">
+              <img loading="lazy" src="images/prime_exhibitor/shared image (80).jpg" alt="Prime Exhibitor screenshot 3">
+            </div>
+            <div class="tags"><span>Flutter</span><span>QR scanning</span><span>Firebase</span></div>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.primeexhibitor.conferenceprime" target="_blank"
+                rel="noopener">Google Play</a>
+              <a href="https://apps.apple.com/us/app/conferenceprime-exhibitor/id6739199295" target="_blank"
+                rel="noopener">App Store</a>
+            </div>
+          </article>
 
-    navItems.forEach(link => link.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Open navigation menu');
-      document.body.classList.remove('menu-open');
-    }));
+          <article class="app">
+            <img class="appicon" src="images/rently/rently 1024 by 512 - Copy.png" alt="Rently app icon">
+            <h3>Rently</h3>
+            <div class="kind">Rental management app</div>
+            <p>Rent and manage equipment, conference tools and devices. Firebase and REST APIs handle listings, bookings
+              and users.</p>
+            <div class="shots">
+              <img loading="lazy" src="images/rently/shared image (59).jpg" alt="Rently screenshot 1">
+              <img loading="lazy" src="images/rently/shared image (63).jpg" alt="Rently screenshot 2">
+              <img loading="lazy" src="images/rently/shared image (64).jpg" alt="Rently screenshot 3">
+            </div>
+            <div class="tags"><span>Flutter</span><span>REST API</span><span>Firebase</span></div>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.mojgenie.rental_app" target="_blank"
+                rel="noopener">Google Play</a>
+            </div>
+          </article>
 
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        navLinks.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        menuToggle.setAttribute('aria-label', 'Open navigation menu');
-        document.body.classList.remove('menu-open');
-      }
-    });
-  }
+          <article class="app">
+            <img class="appicon" src="images/prime_scanner/1920x1080(16_9) (1).png" alt="Prime Scanner app icon">
+            <h3>Prime Scanner</h3>
+            <div class="kind">Check-in and badge scanning app</div>
+            <p>Fast, reliable attendee check-in and badge scanning, optimized for PDA devices at event entry points.</p>
+            <div class="shots">
+              <img loading="lazy" src="images/prime_scanner/ss 1 2.png" alt="Prime Scanner screenshot 1">
+              <img loading="lazy" src="images/prime_scanner/ss 2 2.png" alt="Prime Scanner screenshot 2">
+              <img loading="lazy" src="images/prime_scanner/ss 4 2.png" alt="Prime Scanner screenshot 3">
+              <img loading="lazy" src="images/prime_scanner/SS 5 1.png" alt="Prime Scanner screenshot 4">
+            </div>
+            <div class="tags"><span>Flutter</span><span>PDA devices</span><span>SQLite</span></div>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.mojgenie.conferenceprimescanningapp"
+                target="_blank" rel="noopener">Google Play</a>
+            </div>
+          </article>
 
-  // Reveal elements as they enter the viewport. Content remains visible if
-  // IntersectionObserver is unavailable or reduced motion is requested.
-  const revealTargets = document.querySelectorAll(
-    '.about .wrap, #works .wrap > .eyebrow, #works .wrap > h2, #works .wrap > .lead, .app, .skill, .job, #how .wrap > .eyebrow, #how .wrap > h2, #how .wrap > .lead, #skills .wrap > .eyebrow, #skills .wrap > h2, #experience .wrap > .eyebrow, #experience .wrap > h2, .contact .wrap'
-  );
+        </div>
+        <p class="more">I’ve built more apps beyond these five. Other projects and practice apps are on <a
+            href="https://github.com/MohammedHashimT/" target="_blank" rel="noopener">my GitHub</a>.</p>
+      </div>
+    </section>
 
-  if (!reduceMotion && 'IntersectionObserver' in window) {
-    revealTargets.forEach((element, index) => {
-      element.classList.add('reveal');
-      if (element.classList.contains('app') || element.classList.contains('skill')) {
-        element.style.setProperty('--reveal-delay', `${(index % 4) * 75}ms`);
-      }
-    });
+    <section id="how" style="padding-top:0">
+      <div class="wrap">
+        <span class="eyebrow">Services</span>
+        <h2>How I work with clients</h2>
+        <p class="lead">I deal with clients and customers directly, so what you ask for is what gets built, released and
+          supported.</p>
+        <div class="skills">
+          <div class="skill"><span class="num">1</span>
+            <h3>Requirements</h3>
+            <p>I talk to you directly, clarify scope and expectations, and turn business needs into clear features.</p>
+          </div>
+          <div class="skill"><span class="num">2</span>
+            <h3>Build</h3>
+            <p>Android and iOS apps from one Flutter codebase, with backends in JavaScript, TypeScript, Node.js, NestJS
+              and Express.js, REST APIs and Firebase.</p>
+          </div>
+          <div class="skill"><span class="num">3</span>
+            <h3>Release</h3>
+            <p>I handle app signing, release builds and store submissions, then ship updates on Google Play and the App
+              Store.</p>
+          </div>
+          <div class="skill"><span class="num">4</span>
+            <h3>Application support</h3>
+            <p>Debugging and log analysis, root-cause analysis, SQL checks on data, API checks with Postman and Jira
+              ticket tracking, backed by basic Linux and network knowledge.</p>
+          </div>
+          <div class="skill"><span class="num">5</span>
+            <h3>Testing and quality</h3>
+            <p>Test automation, API testing, load and stress testing with k6, automated device testing, and clear bug
+              reports that developers can reproduce.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    const observer = new IntersectionObserver((entries, currentObserver) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          currentObserver.unobserve(entry.target);
-        }
+    <section id="skills" style="padding-top:0">
+      <div class="wrap">
+        <span class="eyebrow">Toolbox</span>
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill">
+            <h3>Client and business</h3>
+            <ul>
+              <li>Requirements gathering</li>
+              <li>Client communication</li>
+              <li>Business needs to technical solutions</li>
+              <li>Stakeholder coordination</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Application support</h3>
+            <ul>
+              <li>Debugging and log analysis</li>
+              <li>Root-cause analysis</li>
+              <li>Troubleshooting</li>
+              <li>Jira (ticketing)</li>
+              <li>Bug reporting</li>
+              <li>User support</li>
+              <li>Basic Linux and servers</li>
+              <li>TCP/IP</li>
+              <li>Network security</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>QA and testing</h3>
+            <ul>
+              <li>Test automation</li>
+              <li>API testing (Postman)</li>
+              <li>Load testing (k6)</li>
+              <li>Automated device testing</li>
+              <li>Bug reproduction</li>
+              <li>CI/CD</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Databases and SQL</h3>
+            <ul>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+              <li>Firestore</li>
+              <li>Database management</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Core</h3>
+            <ul>
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>Android</li>
+              <li>iOS</li>
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Reusable UI components</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>State management</h3>
+            <ul>
+              <li>Provider</li>
+              <li>GetX</li>
+              <li>Riverpod</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Architecture and practice</h3>
+            <ul>
+              <li>Clean Architecture</li>
+              <li>Code reviews</li>
+              <li>Testing and debugging</li>
+              <li>CI/CD</li>
+              <li>Application security</li>
+              <li>Performance optimization</li>
+              <li>Agile</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Backend</h3>
+            <ul>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>NestJS</li>
+              <li>Express.js</li>
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>Firebase Auth</li>
+              <li>Cloud Messaging</li>
+              <li>REST APIs</li>
+              <li>Third-party SDKs</li>
+              <li>Shared Preferences</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Device features</h3>
+            <ul>
+              <li>QR and barcode scanning</li>
+              <li>Camera</li>
+              <li>Maps and geolocation</li>
+              <li>Biometrics</li>
+              <li>Push notifications</li>
+              <li>Local notifications</li>
+              <li>PDA devices</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Release</h3>
+            <ul>
+              <li>Google Play Console</li>
+              <li>App Store Connect</li>
+              <li>APK and AAB builds</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Tools and web</h3>
+            <ul>
+              <li>Git and GitHub</li>
+              <li>Android Studio</li>
+              <li>VS Code</li>
+              <li>Postman</li>
+              <li>Jira</li>
+              <li>k6</li>
+              <li>HTML and CSS</li>
+              <li>Tailwind CSS</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Certifications</h3>
+            <ul>
+              <li>AWS</li>
+              <li>DevOps Engineering</li>
+              <li>Network Security</li>
+              <li>TCP/IP</li>
+              <li>Data Science</li>
+              <li>Big Data</li>
+              <li>Python</li>
+              <li>Machine Learning</li>
+              <li>Flutter Full Stack</li>
+              <li>IBM Skills Build</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" style="padding-top:0">
+      <div class="wrap">
+        <span class="eyebrow">Career</span>
+        <h2>Experience and education</h2>
+        <div class="tl">
+          <div class="job">
+            <h3>Flutter Developer, Mojgenie IT Solutions</h3>
+            <div class="when">Mar 2025 – Oct 2026 · Kerala, India</div>
+            <ul>
+              <li>Gathered requirements directly from clients and customers, clarified scope and expectations, and
+                turned them into app features delivered end to end.</li>
+              <li>Developed, deployed and maintained 5+ cross-platform apps for Android and iOS, including apps for
+                healthcare conferences.</li>
+              <li>Built conference, exhibitor and rental apps with QR scanning, check-in and attendee management.</li>
+              <li>Implemented event registration, digital certificates and payment receipts.</li>
+              <li>Integrated REST APIs, Firebase and third-party services, with Firebase Authentication for secure user
+                access.</li>
+              <li>Built a check-in app optimized for PDA devices for fast verification at live events.</li>
+              <li>Managed app signing, release builds and store submissions, and maintained updates on Google Play and
+                the App Store.</li>
+              <li>Debugged issues using logs and error reports, found root causes and fixed them, and tracked issues in
+                Jira.</li>
+              <li>Tested REST API endpoints with Postman, checked data with SQL, and reproduced and reported bugs for
+                developers.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h3>Flutter Developer, Softroniics</h3>
+            <div class="when">Feb 2024 – Mar 2025 · Kerala, India</div>
+            <ul>
+              <li>Turned UI/UX designs into responsive, reusable, maintainable Flutter widgets and screens.</li>
+              <li>Integrated REST APIs and third-party packages for data-driven features.</li>
+              <li>Used Git for branching and teamwork, took part in code reviews, and tested on emulators and real
+                devices.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h3>MSc Computer Science</h3>
+            <div class="when">2022 – 2024 · Nilgiri College of Arts and Science</div>
+            <ul>
+              <li>BSc Computer Science (2019 – 2022), Government Arts and Science College.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let’s work together</h2>
+        <p class="lead">I’m available immediately in Dubai and open to relocating. Send me a message about your project
+          or role.</p>
+        <div class="links">
+          <a href="mailto:hashimbabnu272@gmail.com">hashimbabnu272@gmail.com</a>
+          <a href="tel:+971508257804">+971 50 825 7804</a>
+          <a href="https://www.linkedin.com/in/mohammed-hashim-t-824955300/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/MohammedHashimT/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Mohammed Hashim T</footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <script>
+    (() => {
+      const progress = document.getElementById('scrollProgress');
+      const backToTop = document.getElementById('backToTop');
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navLinks = document.querySelector('.nav-links');
+      const navItems = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      const updateScrollUI = () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+        progress.style.width = `${percent}%`;
+        backToTop.classList.toggle('visible', window.scrollY > 500);
+      };
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
 
-    revealTargets.forEach(element => observer.observe(element));
-  }
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+          navLinks.classList.toggle('open', !isOpen);
+          document.body.classList.toggle('menu-open', !isOpen);
+        });
 
-  // Highlight the section currently in view.
-  if ('IntersectionObserver' in window) {
-    const sections = [...document.querySelectorAll('main section[id]')];
-    const sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navItems.forEach(link => {
-            const active = link.getAttribute('href') === `#${entry.target.id}`;
-            link.classList.toggle('active', active);
-            if (active) link.setAttribute('aria-current', 'location');
-            else link.removeAttribute('aria-current');
+        navItems.forEach(link => link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Open navigation menu');
+          document.body.classList.remove('menu-open');
+        }));
+
+        document.addEventListener('keydown', event => {
+          if (event.key === 'Escape') {
+            navLinks.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open navigation menu');
+            document.body.classList.remove('menu-open');
+          }
+        });
+      }
+
+      // Reveal elements as they enter the viewport. Content remains visible if
+      // IntersectionObserver is unavailable or reduced motion is requested.
+      const revealTargets = document.querySelectorAll(
+        '.about .wrap, #works .wrap > .eyebrow, #works .wrap > h2, #works .wrap > .lead, .app, .skill, .job, #how .wrap > .eyebrow, #how .wrap > h2, #how .wrap > .lead, #skills .wrap > .eyebrow, #skills .wrap > h2, #experience .wrap > .eyebrow, #experience .wrap > h2, .contact .wrap'
+      );
+
+      if (!reduceMotion && 'IntersectionObserver' in window) {
+        revealTargets.forEach((element, index) => {
+          element.classList.add('reveal');
+          if (element.classList.contains('app') || element.classList.contains('skill')) {
+            element.style.setProperty('--reveal-delay', `${(index % 4) * 75}ms`);
+          }
+        });
+
+        const observer = new IntersectionObserver((entries, currentObserver) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              currentObserver.unobserve(entry.target);
+            }
           });
-        }
-      });
-    }, { rootMargin: '-25% 0px -60% 0px' });
-    sections.forEach(section => sectionObserver.observe(section));
-  }
-})();
-</script>
+        }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+
+        revealTargets.forEach(element => observer.observe(element));
+      }
+
+      // Highlight the section currently in view.
+      if ('IntersectionObserver' in window) {
+        const sections = [...document.querySelectorAll('main section[id]')];
+        const sectionObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              navItems.forEach(link => {
+                const active = link.getAttribute('href') === `#${entry.target.id}`;
+                link.classList.toggle('active', active);
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
+              });
+            }
+          });
+        }, { rootMargin: '-25% 0px -60% 0px' });
+        sections.forEach(section => sectionObserver.observe(section));
+      }
+    })();
+  </script>
 
 </body>
+
 </html>
